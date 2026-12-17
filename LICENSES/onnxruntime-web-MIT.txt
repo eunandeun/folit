@@ -1,0 +1,3 @@
+onnxruntime-web 1.17.3 (assets/ai/ort.wasm.min.js, assets/ai/ort-wasm-simd.wasm)
+Copyright (c) Microsoft Corporation. Licensed under the MIT License.
+https://github.com/microsoft/onnxruntime/blob/main/LICENSE

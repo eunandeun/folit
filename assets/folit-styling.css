@@ -1,0 +1,538 @@
+/* STYLING page only — restyled to match CLOSET / item detail / ADD ITEM (design PDF pages 2–6).
+   Every rule is scoped to .page.styling, so no other page changes. Layout and behaviour are untouched. */
+.page.styling{
+  --sf:"ITC Avant Garde Gothic Pro","ITC Avant Garde Gothic","Avant Garde","TeX Gyre Adventor","Pretendard Variable",sans-serif;
+  --sm:#b63683;--sl:#b8fea3;--sg:#808080;--sg2:#b3b3b3;--sg3:#4d4d4d;
+  font-family:var(--sf);color:#000;padding-top:calc(48 * var(--tu));gap:calc(72 * var(--tu));
+}
+.page.styling *{font-family:var(--sf)}
+.page.styling :focus-visible{outline:2px solid #000;outline-offset:2px;border-radius:0}
+
+/* ---- page title: plain type on white, like the design pages ---- */
+.page.styling .page-hero{background:#fff;border:0;border-radius:0;padding:0;align-items:end;gap:24px}
+.page.styling .page-hero .kicker{font:400 max(13px,calc(24 * var(--tu)))/1 var(--sf);color:var(--sg);letter-spacing:.04em;margin-bottom:calc(18 * var(--tu))}
+.page.styling .page-hero .kicker svg{display:none}
+.page.styling .display.sm{font:400 clamp(34px,calc(84 * var(--tu)),72px)/1 var(--sf);letter-spacing:-.01em;text-transform:uppercase}
+.page.styling .ph-copy{background:none;border-radius:0;padding:0;max-width:420px;font-weight:400;color:var(--sg3);font-size:15px;line-height:1.6}
+.page.styling .ph-st2,.page.styling .sticker,.page.styling .board-st{display:none}
+
+/* ---- buttons: thin square outlines, magenta for the main action ---- */
+.page.styling .btn{border-radius:0;border:max(calc(2 * var(--u)),1px) solid var(--sg);background:#fff;color:#000;font:400 14px/1 var(--sf);letter-spacing:.02em;min-height:42px;padding:0 16px;box-shadow:none;transform:none}
+.page.styling .btn:hover:not(:disabled){border-color:#000;box-shadow:none;transform:none}
+.page.styling .btn-lav,.page.styling .btn-ghost{background:#fff;color:#000}
+.page.styling .btn-ink{background:var(--sm);border-color:var(--sm);color:#fff;border-radius:999px}
+.page.styling .btn-ink:hover:not(:disabled){filter:brightness(1.08);border-color:var(--sm)}
+.page.styling .btn.big{font-family:var(--sf);font-size:max(16px,calc(30 * var(--tu)));min-height:max(48px,calc(65.7 * var(--tu)))}
+.page.styling .btn .ico{width:15px;height:15px}
+.page.styling .link{font:400 13px/1 var(--sf);text-decoration:none;color:var(--sg2);border:1px solid #ccc;padding:9px 12px;display:inline-flex;align-items:center;letter-spacing:.02em}
+.page.styling .link:hover{color:#000;border-color:#000}
+.page.styling .link.danger{color:var(--sg2)!important}
+.page.styling .link.danger:hover{color:var(--sm)!important;border-color:var(--sm)}
+
+/* ---- chips & segmented control = CLOSET category buttons ---- */
+.page.styling .chip{border-radius:0;border:max(calc(2 * var(--u)),1px) solid var(--sg);background:#fff;font:400 13px/1 var(--sf);min-height:36px;padding:0 12px;color:#000}
+.page.styling .chip.sm{min-height:32px;font-size:12px;padding:0 10px}
+.page.styling .chip:hover{border-color:#000}
+.page.styling .chip.on{background:var(--sm);border-color:var(--sm);color:#fff}
+.page.styling .seg{background:none;border-radius:0;padding:0;gap:8px}
+.page.styling .seg button{border-radius:0;border:max(calc(2 * var(--u)),1px) solid var(--sg);background:#fff;font:400 13px/1 var(--sf);min-height:38px;color:#000}
+.page.styling .seg button small{color:var(--sm)}
+.page.styling .seg button.on{background:var(--sm);border-color:var(--sm);color:#fff}
+.page.styling .seg button.on small{color:#fff}
+
+/* ---- panels: white, square, thin grey rule ---- */
+.page.styling .b-src,.page.styling .b-meta{background:#fff;border:1px solid #d6d6d6;border-radius:0;box-shadow:none}
+.page.styling .b-meta .label,.page.styling .label{font:400 15px/1.2 var(--sf);letter-spacing:.03em;-webkit-text-stroke:.02em currentColor}
+.page.styling .lbl{font:400 14px/1.2 var(--sf);color:#000;-webkit-text-stroke:.02em currentColor}
+.page.styling .inp{border-radius:0;border:max(calc(2 * var(--u)),1px) solid var(--sg);font:400 16px/1.4 var(--sf);background:#fff}
+.page.styling .inp:focus{border-color:#000;box-shadow:none}
+.page.styling .hint,.page.styling .muted{color:var(--sg);font-family:var(--sf)}
+.page.styling .err{color:var(--sm)}
+.page.styling .chosen{background:#fff;border:0;border-top:1px solid #e3e3e3;border-bottom:1px solid #e3e3e3;border-radius:0;padding:12px 0}
+.page.styling .chosen-i i{font:400 10px var(--sf);color:var(--sg)}
+.page.styling .chosen-i em{background:var(--sm);border-radius:0}
+.page.styling .chosen-i button:hover{background:var(--sl)}
+
+/* ---- source items: cut-outs on white, like the CLOSET grid ---- */
+.page.styling .icard{background:#fff;border:1px solid transparent;border-radius:0;box-shadow:none}
+.page.styling .icard:hover{transform:translateY(-3px);border-color:transparent;box-shadow:none}
+.page.styling .icard-img,.page.styling .t-pink,.page.styling .t-lime,.page.styling .t-lav,.page.styling .t-mint,.page.styling .t-ivory,.page.styling .t-sky{background:#fff}
+.page.styling .icard-img .tag{display:none}
+.page.styling .icard.sel{border-color:var(--sm);box-shadow:none}
+.page.styling .sel-check{background:var(--sm);border-radius:0;width:22px;height:22px}
+.page.styling .icard-meta{font-family:var(--sf)}
+.page.styling .icard-cat{font:400 10px var(--sf);color:var(--sg)}
+.page.styling .pcard,.page.styling .pcard-meta{border-radius:0;border-color:#d6d6d6;box-shadow:none}
+
+/* ---- boards: white with a light grid of dots, thin outline, no offset shadow ---- */
+.page.styling .board{border-radius:0!important;border:1px solid #cfcfcf;background-color:#fff!important;background-image:radial-gradient(circle,#e9e9e9 0 2.5px,transparent 3px)!important;background-size:26px 26px!important;box-shadow:none!important}
+.page.styling .board.small{background-size:16px 16px!important;background-image:radial-gradient(circle,#ececec 0 1.6px,transparent 2px)!important}
+.page.styling .board-wrap .board{box-shadow:none;border-radius:0}
+.page.styling .board-empty b{background:#fff;border:max(calc(2 * var(--u)),1px) solid var(--sg);border-radius:0;font:400 16px/1 var(--sf);padding:10px 16px}
+.page.styling .board-empty span{background:none;color:var(--sg);font-weight:400}
+.page.styling .placed{filter:none}
+.page.styling .placed.sel{outline:1.5px dashed var(--sm);border-radius:0}
+.page.styling .placed-tools{border-radius:0;border:1px solid var(--sg);box-shadow:none}
+.page.styling .placed-tools button{border-radius:0;font-family:var(--sf)}
+.page.styling .placed-tools button:hover{background:var(--sl)}
+.page.styling .placed-tools .del:hover{background:#fbe3f0}
+.page.styling .wish-tag{background:var(--sm);border-radius:0;font-family:var(--sf)}
+
+/* ---- outfit archive ---- */
+.page.styling .title{font:400 clamp(24px,calc(52 * var(--tu)),44px)/1.1 var(--sf);text-transform:uppercase;letter-spacing:0}
+.page.styling .sec-head{align-items:center}
+.page.styling .ocard-btn:hover .board{transform:translateY(-4px);box-shadow:none!important}
+.page.styling .ocard-meta b{font:400 16px/1.3 var(--sf);-webkit-text-stroke:.02em currentColor;text-transform:uppercase}
+.page.styling .ocard-act{gap:8px}
+.page.styling .occ{border-radius:0;border:max(calc(2 * var(--u)),1px) solid var(--sg);background:#fff!important;font:400 11px/1 var(--sf)}
+.page.styling .empty{border-radius:0;border:1px dashed #cfcfcf;font-family:var(--sf)}
+.page.styling .empty svg{display:none}
+
+/* ---- dialogs opened from this page ---- */
+.page.styling .overlay{background:rgba(255,255,255,.72);-webkit-backdrop-filter:blur(3px);backdrop-filter:blur(3px)}
+.page.styling .modal{border-radius:0;border:1px solid var(--sg);box-shadow:none;background:#fff}
+.page.styling .modal-head{background:#fff;border-bottom:1px solid #e6e6e6}
+.page.styling .modal-title{font:400 18px/1 var(--sf);-webkit-text-stroke:.02em currentColor;text-transform:uppercase}
+.page.styling .icon-btn{border-radius:0;border:1px solid var(--sg)}
+.page.styling .export-img{border-radius:0;border:1px solid #d6d6d6}
+
+@media (max-width:760px){
+  .page.styling{padding:20px 16px 0;gap:44px}
+  .page.styling .display.sm{font-size:34px}
+}
+
+/* ---- STYLING: the item panel stays in the page flow instead of following the scroll ---- */
+.page.styling .b-src{position:static;top:auto}
+
+/* ---- explanatory Korean sentences: a little smaller (STYLING + MY PAGE) ---- */
+.page.styling .ph-copy{font-size:13px;line-height:1.6}
+.page.styling .fx-desc,.page.mypage .fx-desc{font-size:12.5px!important;line-height:1.6}
+.page.mypage .taste p{font-size:13.5px!important;line-height:1.75!important}
+
+/* ================= MY PAGE — same language as STYLING / CLOSET ================= */
+.page.mypage{
+  --sf:"ITC Avant Garde Gothic Pro","ITC Avant Garde Gothic","Avant Garde","TeX Gyre Adventor","Pretendard Variable",sans-serif;
+  --sm:#b63683;--sl:#b8fea3;--sg:#808080;--sg2:#b3b3b3;--sg3:#4d4d4d;
+  font-family:var(--sf);color:#000;padding-top:calc(48 * var(--tu));gap:calc(72 * var(--tu));--purple:#b63683;--lav:#ebc3dc;
+}
+.page.mypage *{font-family:var(--sf)}
+.page.mypage :focus-visible{outline:2px solid #000;outline-offset:2px;border-radius:0}
+.page.mypage .sticker,.page.mypage .me-st,.page.mypage .taste-star,.page.mypage .kicker svg{display:none}
+.page.mypage .kicker{font:400 max(13px,calc(24 * var(--tu)))/1 var(--sf);color:var(--sg);letter-spacing:.04em}
+.page.mypage .display.sm{font:400 clamp(34px,calc(84 * var(--tu)),72px)/1 var(--sf);letter-spacing:-.01em;text-transform:none}
+.page.mypage .me-info>.muted{font-size:14px;color:var(--sg3)}
+/* avatar: plain outlined square tag instead of the dotted tilted card */
+.page.mypage .me-card{background:#fff!important;border:max(calc(2 * var(--u)),1px) solid var(--sg);border-radius:0;box-shadow:none;transform:none}
+.page.mypage .avatar{border:1px solid var(--sg);box-shadow:none!important;font-family:var(--sf);font-weight:400}
+/* buttons */
+.page.mypage .btn{border-radius:0;border:max(calc(2 * var(--u)),1px) solid var(--sg);background:#fff;color:#000;font:400 14px/1 var(--sf);letter-spacing:.02em;min-height:42px;padding:0 16px;box-shadow:none;transform:none}
+.page.mypage .btn:hover:not(:disabled){border-color:#000;box-shadow:none;transform:none}
+.page.mypage .btn-ink{background:var(--sm);border-color:var(--sm);color:#fff;border-radius:999px}
+.page.mypage .btn-ink:hover:not(:disabled){filter:brightness(1.08);border-color:var(--sm)}
+.page.mypage .btn .ico{width:15px;height:15px}
+.page.mypage .link{font:400 13px/1 var(--sf);text-decoration:none;color:var(--sg2);border:1px solid #ccc;padding:9px 12px;display:inline-flex;align-items:center;letter-spacing:.02em}
+.page.mypage .link:hover{color:#000;border-color:#000}
+.page.mypage .link.danger{color:var(--sg2)!important}
+.page.mypage .link.danger:hover{color:var(--sm)!important;border-color:var(--sm)}
+/* number boxes */
+.page.mypage .me-nums div{border-radius:0;border:max(calc(2 * var(--u)),1px) solid var(--sg);background:#fff}
+.page.mypage .me-nums b{font:400 30px/1 var(--sf)}
+.page.mypage .me-nums span{font:400 12px/1.3 var(--sf);color:var(--sg);letter-spacing:.02em}
+/* taste: white panel, thin rule, lime tag label */
+.page.mypage .taste{background:#fff;color:#000;border:1px solid #d6d6d6;border-radius:0}
+.page.mypage .taste .label{display:inline-block;background:var(--sl);color:#000;padding:6px 12px;font:400 13px/1 var(--sf);letter-spacing:.03em;border-radius:0 12px 12px 12px}
+.page.mypage .taste-title{font:400 clamp(28px,calc(70 * var(--tu)),56px)/1.05 var(--sf);text-transform:uppercase;letter-spacing:-.01em}
+.page.mypage .taste-dot{border:1px solid var(--sg)}
+.page.mypage .taste p{color:var(--sg3)}
+.page.mypage .taste p b{color:#000;background:none;border-bottom:2px solid var(--sm);border-radius:0;padding:0 1px}
+.page.mypage .btn-white{background:#fff;color:#000}
+/* stat cards */
+.page.mypage .st-card{border-radius:0;border:1px solid #d6d6d6;background:#fff;box-shadow:none}
+.page.mypage .st-h{font:400 17px/1.2 var(--sf);text-transform:uppercase;letter-spacing:.01em}
+.page.mypage .st-h .muted{font:400 12px var(--sf);color:var(--sg);text-transform:none}
+.page.mypage .donut-c b{font:400 36px/1 var(--sf)}
+.page.mypage .legend,.page.mypage .legend b,.page.mypage .bar-row,.page.mypage .bar-v,.page.mypage .palette-legend{font-family:var(--sf);font-weight:400}
+.page.mypage .legend i,.page.mypage .palette-legend i{border-radius:0}
+.page.mypage .tc-sw{border-radius:0;border:1px solid var(--sg);box-shadow:none}
+.page.mypage .topcolor b{font:400 24px/1.1 var(--sf);text-transform:uppercase}
+.page.mypage .palette{border-radius:0;border:1px solid var(--sg)}
+.page.mypage .style-big{font:400 clamp(32px,calc(70 * var(--tu)),46px)/1 var(--sf);color:var(--sm);text-transform:uppercase;letter-spacing:-.01em}
+.page.mypage .bar-track{border-radius:0;background:#f1f1f1}
+.page.mypage .bar-fill{border-radius:0}
+.page.mypage .hint{color:var(--sg);font-size:12.5px}
+/* worn lists */
+.page.mypage .wear-list li{border-radius:0}
+.page.mypage .wear-list li:hover{background:#f6f6f6}
+.page.mypage .wl-rank{font:400 20px var(--sf);color:var(--sm)}
+.page.mypage .wl-img{background:#fff;border-radius:0}
+.page.mypage .wear-list li>div b{font-weight:400;-webkit-text-stroke:.02em currentColor;font-size:13px}
+.page.mypage .wear-list em,.page.mypage .wear-list em.low{background:#fff;border:1px solid var(--sg);border-radius:0;font:400 13px var(--sf);color:#000}
+/* section heads, calendar, log */
+.page.mypage .title{font:400 clamp(24px,calc(52 * var(--tu)),44px)/1.1 var(--sf);text-transform:uppercase;letter-spacing:0}
+.page.mypage .cal{border-radius:0;border:1px solid #d6d6d6;box-shadow:none}
+.page.mypage .cal-title{font:400 24px var(--sf);text-transform:uppercase}
+.page.mypage .cal-title span{color:var(--sm)}
+.page.mypage .cal-wd{font:400 11px var(--sf);color:var(--sg)}
+.page.mypage .cal-cell{border-radius:0;border:1px solid #e3e3e3;background:#fff}
+.page.mypage .cal-cell.blank{border:0}
+.page.mypage .cal-cell:not(.blank):hover{border-color:#000}
+.page.mypage .cal-cell.today{border-color:var(--sm);box-shadow:inset 0 0 0 1px var(--sm)}
+.page.mypage .cal-cell.today .cal-d{background:var(--sm);border-radius:0}
+.page.mypage .cal-d{font:400 12px var(--sf)}
+.page.mypage .cal-count b{font-family:var(--sf);font-weight:400}
+.page.mypage .icon-btn{border-radius:0}
+.page.mypage .icon-btn.ring{border:1px solid var(--sg);background:#fff;box-shadow:none}
+.page.mypage .icon-btn.ring:hover{background:var(--sl)}
+.page.mypage .board{border-radius:0!important;border:1px solid #cfcfcf;background-color:#fff!important;background-image:radial-gradient(circle,#ececec 0 1.6px,transparent 2px)!important;background-size:16px 16px!important;box-shadow:none!important}
+.page.mypage .log-date{font:400 15px var(--sf)}
+.page.mypage .log-item b{font-weight:400;text-transform:uppercase;font-size:12px}
+.page.mypage .empty{border-radius:0;border:1px dashed #cfcfcf}
+.page.mypage .empty svg{display:none}
+/* dialogs opened from MY PAGE (edit profile, reset, calendar log) */
+.page.mypage .overlay{background:rgba(255,255,255,.72);-webkit-backdrop-filter:blur(3px);backdrop-filter:blur(3px)}
+.page.mypage .modal{border-radius:0;border:1px solid var(--sg);box-shadow:none;background:#fff}
+.page.mypage .modal-head{background:#fff;border-bottom:1px solid #e6e6e6}
+.page.mypage .modal-title{font:400 18px/1 var(--sf);-webkit-text-stroke:.02em currentColor;text-transform:uppercase}
+.page.mypage .lbl{font:400 14px/1.2 var(--sf);color:#000;-webkit-text-stroke:.02em currentColor}
+.page.mypage .inp{border-radius:0;border:max(calc(2 * var(--u)),1px) solid var(--sg);font:400 16px/1.4 var(--sf)}
+.page.mypage .inp:focus{border-color:#000;box-shadow:none}
+.page.mypage .sw{border-radius:50%}
+.page.mypage .sw.on{box-shadow:0 0 0 3px #fff,0 0 0 5px var(--sm)}
+.page.mypage .pick{border-radius:0}
+.page.mypage .pick.on{border-color:var(--sm);box-shadow:0 0 0 1px var(--sm)}
+@media (max-width:760px){
+  .page.mypage{padding:20px 16px 0;gap:44px}
+  .page.mypage .display.sm{font-size:34px}
+}
+
+/* ---- STYLING source cards: every card shows its photo and its caption ---- */
+.page.styling .src-grid{grid-auto-rows:max-content;align-content:start}
+.page.styling .src-grid .icard{height:auto;overflow:hidden}
+.page.styling .src-grid .icard-img{aspect-ratio:1/1;padding:8%}
+.page.styling .src-grid .icard-meta{display:flex;padding:6px 6px 10px}
+.page.styling .src-grid .icard-name{font:400 11.5px/1.3 var(--sf);white-space:normal;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;-webkit-text-stroke:.015em currentColor}
+.page.styling .src-grid .icard-sub{font:400 10.5px/1.3 var(--sf);color:var(--sg)}
+.page.styling .src-grid .wear{color:var(--sm);font-weight:400}
+
+/* ================= FRIENDS + FRIEND profile — same language as MY PAGE ================= */
+.page.friends,.page.friend{
+  --sf:"ITC Avant Garde Gothic Pro","ITC Avant Garde Gothic","Avant Garde","TeX Gyre Adventor","Pretendard Variable",sans-serif;
+  --sm:#b63683;--sl:#b8fea3;--sg:#808080;--sg2:#b3b3b3;--sg3:#4d4d4d;
+  font-family:var(--sf);color:#000;padding-top:calc(48 * var(--tu));
+}
+.page.friends *,.page.friend *{font-family:var(--sf)}
+.page.friends :focus-visible,.page.friend :focus-visible{outline:2px solid #000;outline-offset:2px;border-radius:0}
+.page.friends .sticker,.page.friend .sticker,.page.friends .kicker svg,.page.friend .kicker svg,.page.friend .fp-st{display:none}
+.page.friends .page-hero{background:#fff;border:0;border-radius:0;padding:0;align-items:end}
+.page.friends .kicker,.page.friend .kicker{font:400 max(13px,calc(24 * var(--tu)))/1 var(--sf);color:var(--sg);letter-spacing:.04em}
+.page.friends .display.sm,.page.friend .display.sm{font:400 clamp(34px,calc(84 * var(--tu)),72px)/1 var(--sf);letter-spacing:-.01em}
+.page.friends .addf{border-radius:0;border:1px solid #d6d6d6;box-shadow:none;background:#fff}
+.page.friends .addf .label{font:400 14px/1 var(--sf);letter-spacing:.03em}
+/* buttons, inputs, tags */
+.page.friends .btn,.page.friend .btn{border-radius:0;border:max(calc(2 * var(--u)),1px) solid var(--sg);background:#fff;color:#000;font:400 14px/1 var(--sf);letter-spacing:.02em;box-shadow:none;transform:none}
+.page.friends .btn:hover:not(:disabled),.page.friend .btn:hover:not(:disabled){border-color:#000;box-shadow:none;transform:none}
+.page.friends .btn-ink,.page.friend .btn-ink,.page.friends .btn-lime{background:var(--sm);border-color:var(--sm);color:#fff;border-radius:999px}
+.page.friends .btn-ink:hover:not(:disabled),.page.friend .btn-ink:hover:not(:disabled),.page.friends .btn-lime:hover:not(:disabled){filter:brightness(1.08);border-color:var(--sm)}
+.page.friends .inp,.page.friend .inp{border-radius:0;border:max(calc(2 * var(--u)),1px) solid var(--sg);font:400 16px/1.4 var(--sf)}
+.page.friends .inp:focus,.page.friend .inp:focus{border-color:#000;box-shadow:none}
+.page.friends .tag,.page.friend .tag{border-radius:0;border:1px solid var(--sg);background:#fff;font:400 11px/1 var(--sf);color:#000}
+.page.friends .link,.page.friend .link{font:400 13px/1 var(--sf);text-decoration:none;color:var(--sg2);border:1px solid #ccc;padding:9px 12px;display:inline-flex;align-items:center}
+.page.friends .link:hover,.page.friend .link:hover{color:#000;border-color:#000}
+.page.friend .link.danger{color:var(--sg2)!important}
+.page.friend .link.danger:hover{color:var(--sm)!important;border-color:var(--sm)}
+.page.friend .back{font:400 13px var(--sf);border-radius:0;color:var(--sg3)}
+.page.friend .back:hover{background:none;color:#000}
+/* section titles */
+.page.friends .title,.page.friend .title{font:400 clamp(24px,calc(52 * var(--tu)),44px)/1.1 var(--sf);text-transform:uppercase;letter-spacing:0}
+.page.friends .subtitle,.page.friend .subtitle{font:400 17px var(--sf);text-transform:uppercase}
+.page.friends .muted,.page.friend .muted,.page.friend .hint{color:var(--sg);font-family:var(--sf)}
+/* friend cards: white, square, thin outline */
+.page.friends .fcard{border-radius:0;border:1px solid #d6d6d6;background:#fff;box-shadow:none}
+.page.friends .fcard:hover{transform:translateY(-3px);box-shadow:none;border-color:#000}
+.page.friends .fcard-top{background:#fff!important;border-bottom:1px solid #e3e3e3}
+.page.friends .fcard>b{font:400 18px/1.2 var(--sf);-webkit-text-stroke:.02em currentColor}
+.page.friends .fcard-meta{font-weight:400;color:var(--sg3)}
+.page.friends .fcard-items .gimg{border:1px solid #d6d6d6;background:#fff}
+.page.friends .avatar,.page.friend .avatar{border:1px solid var(--sg);font-family:var(--sf);font-weight:400;box-shadow:none!important}
+/* inbox / lending */
+.page.friends .rec{border-radius:0;border:1px solid #d6d6d6;background:#fff;box-shadow:none}
+.page.friends .rec-note{background:#fff;border-left:3px solid var(--sl);border-radius:0;font:400 15px/1.5 var(--sf)}
+.page.friends .lend-row,.page.friends .sent{border-radius:0;border:1px solid #e3e3e3}
+.page.friends .wl-img,.page.friend .wl-img{background:#fff;border-radius:0}
+/* friend profile hero: white panel instead of the colour slab */
+.page.friend .fp-hero{background:#fff!important;border:1px solid #d6d6d6;border-radius:0}
+.page.friend .fp-hero .tag{background:#fff}
+.page.friend .tabs{margin-top:0}
+.page.friend .tab{border-radius:0;border:max(calc(2 * var(--u)),1px) solid var(--sg);font:400 13px/1 var(--sf);background:#fff;color:#000}
+.page.friend .tab:hover{border-color:#000}
+.page.friend .tab.on{background:var(--sm);border-color:var(--sm);color:#fff}
+.page.friend .tab small{background:none;border:0;color:inherit}
+/* their items + outfits */
+.page.friend .icard{background:#fff;border:1px solid transparent;border-radius:0;box-shadow:none}
+.page.friend .icard:hover{transform:translateY(-3px);border-color:transparent;box-shadow:none}
+.page.friend .icard-img{background:#fff!important}
+.page.friend .icard-cat{font:400 10.5px var(--sf);color:var(--sg)}
+.page.friend .board,.page.friends .board{border-radius:0!important;border:1px solid #cfcfcf;background-color:#fff!important;background-image:radial-gradient(circle,#ececec 0 1.6px,transparent 2px)!important;background-size:16px 16px!important;box-shadow:none!important}
+.page.friend .ocard-btn:hover .board{transform:translateY(-4px);box-shadow:none!important}
+.page.friend .ocard-meta b{font:400 15px/1.3 var(--sf);text-transform:uppercase}
+.page.friend .pick{border-radius:0}
+.page.friend .pick.on{border-color:var(--sm);box-shadow:0 0 0 1px var(--sm)}
+.page.friends .empty,.page.friend .empty{border-radius:0;border:1px dashed #cfcfcf}
+.page.friends .empty svg,.page.friend .empty svg{display:none}
+/* dialogs from these pages */
+.page.friends .overlay,.page.friend .overlay{background:rgba(255,255,255,.72);-webkit-backdrop-filter:blur(3px);backdrop-filter:blur(3px)}
+.page.friends .modal,.page.friend .modal{border-radius:0;border:1px solid var(--sg);box-shadow:none;background:#fff}
+.page.friends .modal-head,.page.friend .modal-head{background:#fff;border-bottom:1px solid #e6e6e6}
+.page.friends .modal-title,.page.friend .modal-title{font:400 18px/1 var(--sf);text-transform:uppercase}
+@media (max-width:760px){.page.friends,.page.friend{padding:20px 16px 0}.page.friends .display.sm,.page.friend .display.sm{font-size:34px}}
+
+/* ===== MY PAGE header (마이페이지완성.pdf) ===== */
+.page.mypage .mh2{display:flex;flex-direction:column;align-items:stretch;container-type:inline-size}
+/* sizes follow the width of the profile area itself (1431.2 design units wide), so it keeps its shape on any screen */
+.page.mypage .mh2>*{--mu:calc(100cqw / 1431.2)}
+.page.mypage .mh2-title{position:relative;align-self:center;display:flex;align-items:flex-end;gap:0;padding-left:calc(79 * var(--mu));height:calc(207 * var(--mu));margin-top:calc(10 * var(--mu))}
+.page.mypage .mh2-f{position:absolute;left:0;top:0;width:calc(185 * var(--mu));height:calc(207 * var(--mu));transform:translateX(calc(-47 * var(--mu)))}
+.page.mypage .mh2-tt{position:relative;padding-bottom:calc(6 * var(--mu))}
+.page.mypage .mh2-kick{font:400 max(12px,calc(26.72 * var(--mu)))/1.1 var(--sf);color:#808080;letter-spacing:.01em;margin:0 0 calc(12 * var(--mu)) calc(4 * var(--mu))}
+.page.mypage .mh2-h{font:400 max(26px,calc(51.57 * var(--mu)))/1 var(--sf);color:#000;-webkit-text-stroke:.022em currentColor;letter-spacing:0;margin:0}
+.page.mypage .mh2-row{display:grid;grid-template-columns:minmax(0,936.2fr) minmax(0,475.4fr);gap:calc(19.6 * var(--mu));margin-top:calc(72 * var(--mu))}
+.page.mypage .mh2-card{display:flex;align-items:center;min-height:calc(323 * var(--mu));padding:calc(20 * var(--mu)) calc(64 * var(--mu)) calc(20 * var(--mu)) calc(63.7 * var(--mu));border:max(calc(1.63 * var(--u)),1px) solid #808080;background:#fff}
+.page.mypage .mh2-av{flex:none;width:calc(204.5 * var(--mu));height:calc(183.5 * var(--mu));align-self:flex-start;margin-top:calc(45 * var(--mu))}
+.page.mypage .mh2-id{flex:none;display:flex;flex-direction:column;align-items:flex-start;margin-left:calc(36.5 * var(--mu))}
+.page.mypage .mh2-handle{font:400 max(20px,calc(42.22 * var(--mu)))/1.15 var(--sf);color:#000;margin:0;padding:0 calc(4 * var(--mu)) calc(6 * var(--mu)) 0;border-bottom:max(calc(2 * var(--u)),1px) solid #b3b3b3}
+.page.mypage .mh2-follow{display:flex;align-items:center;gap:calc(8 * var(--mu));margin:calc(16 * var(--mu)) 0 0 calc(10 * var(--mu));font:400 max(10px,calc(19.78 * var(--mu)))/1 var(--sf);color:#666;-webkit-text-stroke:.015em currentColor}
+.page.mypage .mh2-fic{width:calc(22 * var(--mu));height:calc(22 * var(--mu));margin-left:calc(4 * var(--mu))}
+.page.mypage .mh2-edit{display:inline-flex;align-items:center;gap:calc(10 * var(--mu));margin-top:calc(26 * var(--mu));height:calc(39.4 * var(--mu));min-height:24px;padding:0 calc(17 * var(--mu));border:0;border-radius:0;background:#aa4081;color:#fff;font:400 max(12px,calc(26.61 * var(--mu)))/1 var(--sf);cursor:pointer}
+.page.mypage .mh2-edit:hover{filter:brightness(1.08)}
+.page.mypage .mh2-pic{width:calc(19 * var(--mu));height:calc(21 * var(--mu))}
+.page.mypage .mh2-nums{margin:0 0 0 auto;display:flex;flex-direction:column;align-items:flex-end;gap:calc(34 * var(--mu))}
+.page.mypage .mh2-nums div{display:flex;align-items:baseline;border:0;background:none}
+.page.mypage .mh2-nums dt{font:400 max(11px,calc(27.55 * var(--mu)))/1.1 var(--sf);color:#000;letter-spacing:0}
+.page.mypage .mh2-nums dt::after{content:"·";display:inline-block;margin:0 calc(10 * var(--mu)) 0 calc(14 * var(--mu));font:500 calc(35.35 * var(--mu))/1 Pretendard,"Apple SD Gothic Neo",sans-serif;transform:translateY(.12em)}
+.page.mypage .mh2-nums dd{margin:0;min-width:calc(17 * var(--mu));text-align:right;font:400 max(13px,calc(31.22 * var(--mu)))/1 var(--sf);color:#000;-webkit-text-stroke:.022em currentColor}
+.page.mypage .mh2-fr{position:relative;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:calc(21 * var(--mu));min-height:calc(323 * var(--mu));padding:calc(20 * var(--mu));border:max(calc(1.16 * var(--u)),1px) solid #808080;background:#fff;cursor:pointer}
+.page.mypage .mh2-trio{width:calc(301 * var(--mu));height:calc(166 * var(--mu));transition:transform .25s ease}
+.page.mypage .mh2-fr:hover .mh2-trio{transform:translateY(calc(-4 * var(--mu)))}
+.page.mypage .mh2-frb{display:inline-flex;align-items:center;justify-content:center;gap:calc(14 * var(--mu));width:calc(245.4 * var(--mu));height:calc(51.5 * var(--mu));min-height:28px;background:#aa4081;color:#fff;font:400 max(13px,calc(34.84 * var(--mu)))/1 var(--sf)}
+.page.mypage .mh2-ficw{width:calc(33 * var(--mu));height:calc(29 * var(--mu))}
+.page.mypage .mh2-badge{position:absolute;top:calc(-25 * var(--mu));right:calc(-21 * var(--mu));width:calc(61.6 * var(--mu));height:calc(61.6 * var(--mu));min-width:26px;min-height:26px;border-radius:50%;background:#aa4081;color:#fff;display:grid;place-items:center;font:400 max(12px,calc(30.45 * var(--mu)))/1 var(--sf);-webkit-text-stroke:.02em currentColor}
+@media (max-width:760px){
+  .page.mypage .mh2-row{grid-template-columns:1fr;gap:14px;margin-top:24px}
+  .page.mypage .mh2-card{flex-wrap:wrap;min-height:0;padding:20px 18px;gap:14px 0}
+  .page.mypage .mh2-av{width:86px;height:78px;margin-top:0;align-self:center}
+  .page.mypage .mh2-id{margin-left:16px}
+  .page.mypage .mh2-nums{flex:0 0 100%;flex-direction:row;flex-wrap:wrap;justify-content:space-between;gap:10px 12px;margin:6px 0 0;padding-top:14px;border-top:1px solid #e3e3e3}
+  .page.mypage .mh2-nums dt::after{margin:0 5px 0 6px;font-size:16px}
+  .page.mypage .mh2-fr{min-height:0;padding:24px 16px 20px;gap:14px}
+  .page.mypage .mh2-trio{width:180px;height:100px}
+  .page.mypage .mh2-badge{top:-10px;right:-8px}
+}
+/* the selected piece's tools sit above every garment on the board */
+.placed-toolwrap{position:absolute;aspect-ratio:1;transform:translate(-50%,-50%);z-index:9999;pointer-events:none}
+.placed-toolwrap .placed-tools{pointer-events:auto}
+.page.friends .fr-back{font:400 13px var(--sf);border-radius:0;color:var(--sg3);margin-bottom:-36px}
+.page.friends .fr-back:hover{background:none;color:#000}
+
+/* profile pictures: person silhouette on the chosen colour (as on MY PAGE), or an uploaded photo */
+.avatar.av-p{border:0!important;box-shadow:none!important;border-radius:0!important;font-size:0!important;-webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='200 520 210 195'%3E%3Cpath fill-rule='evenodd' d='M305.86 527.34C249.40 527.34 203.63 573.11 203.63 629.57C203.63 662.67 219.37 692.10 243.77 710.78C255.35 688.26 278.80 672.85 305.86 672.85C332.92 672.85 356.37 688.26 367.94 710.78C392.34 692.10 408.09 662.67 408.09 629.57C408.09 573.11 362.32 527.34 305.86 527.34M346.40 611.97C346.40 634.36 328.25 652.51 305.86 652.51C283.47 652.51 265.32 634.36 265.32 611.97C265.32 589.58 283.47 571.43 305.86 571.43C328.25 571.43 346.40 589.58 346.40 611.97'/%3E%3C/svg%3E") center top/contain no-repeat;mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='200 520 210 195'%3E%3Cpath fill-rule='evenodd' d='M305.86 527.34C249.40 527.34 203.63 573.11 203.63 629.57C203.63 662.67 219.37 692.10 243.77 710.78C255.35 688.26 278.80 672.85 305.86 672.85C332.92 672.85 356.37 688.26 367.94 710.78C392.34 692.10 408.09 662.67 408.09 629.57C408.09 573.11 362.32 527.34 305.86 527.34M346.40 611.97C346.40 634.36 328.25 652.51 305.86 652.51C283.47 652.51 265.32 634.36 265.32 611.97C265.32 589.58 283.47 571.43 305.86 571.43C328.25 571.43 346.40 589.58 346.40 611.97'/%3E%3C/svg%3E") center top/contain no-repeat}
+.avatar.av-photo{border:0!important;box-shadow:none!important;border-radius:50%!important;background-size:cover;background-position:center;font-size:0!important}
+.a-leaf,.a-bg-leaf{background:#c9ffae}
+.page.mypage .mh2-av.avatar{display:block}
+.page.mypage .mh2-av.av-photo{width:calc(183.5 * var(--mu));height:calc(183.5 * var(--mu));margin-left:calc(10.5 * var(--mu));margin-right:calc(10.5 * var(--mu))}
+.av-pick{flex-wrap:wrap;align-items:center}
+.av-pick .av-up{display:inline-grid;place-items:center;background:#fff;border:1px dashed #808080;color:#4d4d4d;cursor:pointer}
+.av-pick .av-up:hover{border-style:solid;color:#000}
+.av-pick .av-up.on{border-style:solid;border-color:#000}
+@media (max-width:760px){.page.mypage .mh2-av.av-photo{width:78px;height:78px}}
+.page.friend .fr-lent{background:#c9ffae;border:0;border-radius:0;color:#4d4d4d;font:400 12px/1 var(--sf);padding:6px 10px;align-self:flex-start}
+
+/* ===== round 23: Outfit Calendar as a wall calendar (photo on top, round dates, outfit shows on hover) ===== */
+.page.mypage .cal.cal2{max-width:600px;margin:0 auto;padding:0;overflow:hidden;background:#fff}
+.page.mypage .cal2 .cal-photo{position:relative;aspect-ratio:1.45;background:#f2f2f2;overflow:hidden;border-bottom:1px solid #d6d6d6}
+.page.mypage .cal2 .cal-photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.page.mypage .cal2 .cal-photo input{position:absolute;width:1px;height:1px;opacity:0;pointer-events:none}
+.page.mypage .cal2 .cal-add{position:absolute;inset:14px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;border:1px dashed #b9b9b9;color:var(--sg2);font:400 12px/1 var(--sf);letter-spacing:.08em;cursor:pointer;transition:border-color .15s,color .15s}
+.page.mypage .cal2 .cal-add svg{width:26px;height:26px}
+.page.mypage .cal2 .cal-add:hover,.page.mypage .cal2 .cal-add:focus-within{border-color:#000;color:#000}
+.page.mypage .cal2 .cal-ph-tools{position:absolute;top:12px;right:12px;display:flex;gap:6px;opacity:0;transition:opacity .15s}
+.page.mypage .cal2 .cal-photo:hover .cal-ph-tools,.page.mypage .cal2 .cal-ph-tools:focus-within{opacity:1}
+.page.mypage .cal2 .cal-ph-btn{background:rgba(255,255,255,.92);border:1px solid #ccc;padding:7px 10px;font:400 11px/1 var(--sf);letter-spacing:.04em;color:#000;cursor:pointer}
+.page.mypage .cal2 .cal-ph-btn:hover{border-color:#000}
+.page.mypage .cal2 .cal-month{position:absolute;right:30px;bottom:26px;font:400 30px/1 var(--sf);letter-spacing:.02em;color:#000;pointer-events:none}
+.page.mypage .cal2 .cal-photo.has .cal-month{color:#fff;text-shadow:0 1px 8px rgba(0,0,0,.35)}
+.page.mypage .cal2 .cal-head{margin:0;padding:14px 22px 4px;gap:8px}
+.page.mypage .cal2 .cal-head .icon-btn{width:30px;height:30px;min-width:0}
+.page.mypage .cal2 .cal-title{font-size:15px;min-width:150px;letter-spacing:.04em}
+.page.mypage .cal2 .cal-count{font-size:12px}
+.page.mypage .cal2 .cal-grid{gap:8px 10px;padding:6px 26px 26px}
+.page.mypage .cal2 .cal-wd{font:italic 400 15px/1 Georgia,"Times New Roman",serif;color:#9a9a9a;padding:8px 0 4px;text-transform:none}
+.page.mypage .cal2 .cal-cell{min-height:0;width:100%;max-width:58px;aspect-ratio:1;justify-self:center;border-radius:50%;border:1px solid #6e6e6e;padding:0;display:grid;grid-template:100%/100%;place-items:center;overflow:hidden;background:#fff;isolation:isolate;position:relative}
+.page.mypage .cal2 .cal-cell.blank{border:0;background:none}
+.page.mypage .cal2 .cal-cell>*{grid-area:1/1}
+.page.mypage .cal2 .cal-d{font:400 14px/1 "Courier New",ui-monospace,monospace;color:#333;background:none!important;padding:0;align-self:center;transition:opacity .2s}
+.page.mypage .cal2 .cal-cell.today{border-color:var(--sm);box-shadow:inset 0 0 0 1px var(--sm)}
+.page.mypage .cal2 .cal-cell.today .cal-d{color:var(--sm)}
+.page.mypage .cal2 .cal-cell.has::after{content:"";grid-area:1/1;align-self:end;margin-bottom:17%;width:4px;height:4px;border-radius:50%;background:var(--sm);transition:opacity .2s}
+.page.mypage .cal2 .cal-thumb{position:absolute;left:50%;top:50%;width:104%;opacity:0;transform:translate(-50%,-50%) scale(.86);transition:opacity .22s,transform .22s;pointer-events:none;z-index:1}
+.page.mypage .cal2 .cal-thumb .board{border:0;border-radius:0;background:#fff}
+.page.mypage .cal2 .cal-name{display:none}
+.page.mypage .cal2 .cal-cell.has:hover .cal-thumb,.page.mypage .cal2 .cal-cell.has:focus-visible .cal-thumb{opacity:1;transform:translate(-50%,-50%)}
+.page.mypage .cal2 .cal-cell.has:hover .cal-d,.page.mypage .cal2 .cal-cell.has:focus-visible .cal-d,.page.mypage .cal2 .cal-cell.has:hover::after{opacity:0}
+.page.mypage .cal2 .cal-cell:not(.blank):hover{border-color:#000;background:#fff}
+@media (max-width:640px){
+  .page.mypage .cal2 .cal-grid{gap:6px;padding:4px 12px 16px}
+  .page.mypage .cal2 .cal-d{font-size:12px}
+  .page.mypage .cal2 .cal-month{font-size:22px}
+  .page.mypage .cal2 .cal-head{padding:10px 12px 2px}
+}
+
+/* ===== round 24: MY PAGE statistics, compact so they read at a glance ===== */
+.page.mypage .stats-grid{gap:10px}
+.page.mypage .st-card{padding:12px 14px;gap:8px}
+.page.mypage .st-h{font-size:13px}
+.page.mypage .st-h .muted{font-size:10.5px}
+.page.mypage .donut-wrap{gap:14px;flex-wrap:nowrap}
+.page.mypage .donut{width:104px!important;height:104px!important}
+.page.mypage .donut svg{width:100%;height:100%}
+.page.mypage .donut-c b{font-size:22px}
+.page.mypage .donut-c span{font-size:10px}
+.page.mypage .legend{gap:2px;font-size:10.5px;min-width:96px}
+.page.mypage .legend i{width:9px;height:9px}
+.page.mypage .topcolor{gap:10px}
+.page.mypage .tc-sw{width:40px;height:40px}
+.page.mypage .topcolor b{font-size:16px}
+.page.mypage .topcolor span{font-size:10.5px}
+.page.mypage .palette{height:22px!important}
+.page.mypage .palette-legend{font-size:10px!important;gap:2px 8px!important;margin-top:6px!important}
+.page.mypage .palette-legend i{width:8px;height:8px}
+.page.mypage .style-big.sm{font-size:26px;margin:0 0 6px}
+.page.mypage .bars{gap:4px}
+.page.mypage .bar-row{grid-template-columns:70px minmax(0,1fr) 38px;gap:8px;font-size:10.5px}
+.page.mypage .bar-v{font-size:10px}
+.page.mypage .bar-track{height:8px}
+.page.mypage .hint{margin-top:4px;font-size:10.5px}
+.page.mypage .wear-list{gap:2px}
+.page.mypage .wear-list li{grid-template-columns:20px 34px minmax(0,1fr) auto;gap:8px;padding:3px 6px}
+.page.mypage .wl-rank{font-size:15px}
+.page.mypage .wl-img{width:34px;height:34px;padding:3px}
+.page.mypage .wear-list li>div{font-size:11px}
+.page.mypage .wear-list li>div b{font-size:11px}
+.page.mypage .wear-list li>div .muted{font-size:10px}
+.page.mypage .wear-list em,.page.mypage .wear-list em.low{font-size:10.5px;padding:2px 6px}
+/* round 24: calendar — dot-matrix month, per-day colour, OUTFIT / COLOR menu, save image */
+.page.mypage .cal2 svg.cal-month{position:absolute;right:30px;bottom:24px;height:44px;width:auto;color:#000;pointer-events:none;font:inherit;text-shadow:none}
+.page.mypage .cal2 .cal-photo.has svg.cal-month{color:#fff;filter:drop-shadow(0 0 1.5px rgba(0,0,0,.45))}
+.page.mypage .cal2 .cal-grid{position:relative}
+.page.mypage .cal2 .cal-cell.tinted{border-color:rgba(0,0,0,.35)}
+.page.mypage .cal2 .cal-cell.tinted:not(.blank):hover{border-color:#000}
+.page.mypage .cal2 .cal-cell.dark .cal-d{color:#fff}
+.page.mypage .cal2 .cal-cell.dark.has::after{background:#fff}
+.page.mypage .cal2 .cal-cell.today.tinted{border-color:var(--sm)}
+.page.mypage .cal2 .cal-pop{position:absolute;z-index:5;transform:translate(-50%,6px);display:flex;gap:6px;padding:6px;background:#fff;border:1px solid #000;box-shadow:0 6px 18px rgba(0,0,0,.12);animation:calPop .14s ease-out}
+@keyframes calPop{from{opacity:0;transform:translate(-50%,0)}to{opacity:1;transform:translate(-50%,6px)}}
+.page.mypage .cal2 .cal-pop-b{display:inline-flex;align-items:center;gap:6px;white-space:nowrap;border:1px solid #ccc;background:#fff;padding:8px 11px;font:400 12px/1 var(--sf);letter-spacing:.04em;color:#000;cursor:pointer}
+.page.mypage .cal2 .cal-pop-b:hover,.page.mypage .cal2 .cal-pop-b:focus-visible{border-color:#000}
+.page.mypage .cal2 .cal-pop-b svg{width:14px;height:14px}
+.page.mypage .cal2 .cal-pop-sw{width:12px;height:12px;border-radius:50%;border:1px solid #999;display:inline-block}
+.page.mypage .cal2 .cal-pop-cols{display:grid;grid-template-columns:repeat(6,22px);gap:6px}
+.page.mypage .cal2 .cal-sw{width:22px;height:22px;border-radius:50%;border:1px solid rgba(0,0,0,.25);padding:0;cursor:pointer;transition:transform .12s}
+.page.mypage .cal2 .cal-sw:hover{transform:scale(1.15)}
+.page.mypage .cal2 .cal-sw.on{box-shadow:0 0 0 2px #fff,0 0 0 3px #000}
+.page.mypage .cal2 .cal-sw.none{background:linear-gradient(135deg,#fff 45%,#d33 45% 55%,#fff 55%)}
+.page.mypage .cal2 .cal-save-row{display:flex;justify-content:center;padding:0 26px 24px}
+.page.mypage .cal2 .cal-save{border-radius:0;border:1px solid #ccc;font:400 12px/1 var(--sf);letter-spacing:.04em;padding:10px 14px;display:inline-flex;align-items:center;gap:6px}
+.page.mypage .cal2 .cal-save:hover{border-color:#000}
+@media (max-width:640px){.page.mypage .cal2 svg.cal-month{height:30px;right:24px;bottom:22px}}
+/* round 25: calendar menu (3 actions), any-colour picker, outfit pinned in the circle */
+.page.mypage .cal2 .cal-pop{flex-direction:column;align-items:stretch}
+.page.mypage .cal2 .cal-pop-b{justify-content:flex-start}
+.page.mypage .cal2 .cal-pop-b.on{border-color:#000}
+.page.mypage .cal2 .cal-pop-pin{width:12px;height:12px;border-radius:50%;border:1px solid #999;display:inline-block;background:radial-gradient(circle,#c0328a 0 2.5px,transparent 3px)}
+.page.mypage .cal2 .cal-pop-cols{grid-template-columns:repeat(6,22px)}
+.page.mypage .cal2 .cal-custom{grid-column:1/-1;position:relative;display:flex;align-items:center;gap:8px;margin-top:2px;padding:6px 8px;border:1px solid #ccc;font:400 11px/1 var(--sf);letter-spacing:.04em;cursor:pointer}
+.page.mypage .cal2 .cal-custom::before{content:"";width:16px;height:16px;border-radius:50%;background:conic-gradient(#f44,#fd4,#4d6,#4cf,#64f,#f4c,#f44);flex:none}
+.page.mypage .cal2 .cal-custom:hover,.page.mypage .cal2 .cal-custom.on,.page.mypage .cal2 .cal-custom:focus-within{border-color:#000}
+.page.mypage .cal2 .cal-custom input{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:pointer;border:0;padding:0}
+.page.mypage .cal2 .cal-cell.has.pinned .cal-thumb{opacity:1;transform:translate(-50%,-50%)}
+.page.mypage .cal2 .cal-cell.has.pinned .cal-d,.page.mypage .cal2 .cal-cell.has.pinned::after{opacity:0}
+.page.mypage .cal2 .cal-cell.pinned .cal-thumb .board{background-color:var(--cellbg,#fff)!important;background-image:none!important}
+/* round 25: MY CATEGORY and MY COLOR grow with their box (the row height is set by the tallest card) */
+.page.mypage .stats-grid>.st-card:nth-child(1),.page.mypage .stats-grid>.st-card:nth-child(2){container-type:size;min-height:200px}
+.page.mypage .stats-grid>.st-card:nth-child(1) .donut-wrap{flex:1 1 0;min-height:0;flex-wrap:nowrap;gap:7cqw;align-items:center;justify-content:center}
+.page.mypage .stats-grid>.st-card:nth-child(1) .donut{width:min(calc(100cqh - 56px),44cqw)!important;height:min(calc(100cqh - 56px),44cqw)!important}
+.page.mypage .stats-grid>.st-card:nth-child(1) .donut-c b{font-size:min(12cqh,8cqw)}
+.page.mypage .stats-grid>.st-card:nth-child(1) .donut-c span{font-size:max(11px,min(4.6cqh,3cqw))}
+.page.mypage .stats-grid>.st-card:nth-child(1) .legend{gap:min(2.6cqh,10px);font-size:max(12px,min(6.2cqh,15px));min-width:0}
+.page.mypage .stats-grid>.st-card:nth-child(1) .legend li{gap:.6em}
+.page.mypage .stats-grid>.st-card:nth-child(1) .legend b{margin-left:1.4em}
+.page.mypage .stats-grid>.st-card:nth-child(1) .legend i{width:.85em;height:.85em}
+.page.mypage .stats-grid>.st-card:nth-child(2){justify-content:space-between}
+.page.mypage .stats-grid>.st-card:nth-child(2)>div:last-child{flex:1 1 0;min-height:0;display:flex;flex-direction:column;justify-content:space-evenly}
+.page.mypage .stats-grid>.st-card:nth-child(2) .topcolor{gap:14px;margin-top:min(3cqh,12px)}
+.page.mypage .stats-grid>.st-card:nth-child(2) .tc-sw{width:min(26cqh,90px);height:min(26cqh,90px)}
+.page.mypage .stats-grid>.st-card:nth-child(2) .topcolor b{font-size:max(18px,min(10cqh,32px))}
+.page.mypage .stats-grid>.st-card:nth-child(2) .topcolor span{font-size:max(11px,min(4.8cqh,14px))}
+.page.mypage .stats-grid>.st-card:nth-child(2) .palette{height:max(26px,min(16cqh,56px))!important}
+.page.mypage .stats-grid>.st-card:nth-child(2) .palette-legend{font-size:max(11px,min(5cqh,14px))!important;gap:.5em 1.1em!important;margin-top:min(4cqh,14px)!important}
+.page.mypage .stats-grid>.st-card:nth-child(2) .palette-legend i{width:.85em;height:.85em}
+
+/* ===== round 29: STYLING in the CLOSET design (chips, mini hangers, hairline squares, names on hover) — layout and functions unchanged ===== */
+/* panels and board: black hairlines like the CLOSET squares */
+.page.styling .b-src,.page.styling .b-meta{border:.5px solid #000}
+.page.styling .board-wrap .board{border:.5px solid #000!important}
+/* My Closet / Wishlist and every small option button: CLOSET filter chips (light grey, white dot; chosen = grey) */
+.page.styling .seg{gap:8px}
+.page.styling .seg button,.page.styling .chips:not(.sty-cats) .chip{position:relative;border:0!important;background:#f2f2f2;color:#b3b3b3;font:400 12px/1 var(--sf);min-height:30px;padding:2px 24px 0 10px;border-radius:0;transition:background .15s,color .15s}
+.page.styling .seg button{min-height:34px;font-size:13px}
+.page.styling .seg button::after,.page.styling .chips:not(.sty-cats) .chip::after{content:"";position:absolute;right:9px;top:50%;width:6px;height:6px;margin-top:-3px;border-radius:50%;background:#fff}
+.page.styling .seg button:hover,.page.styling .chips:not(.sty-cats) .chip:hover{background:#e8e8e8;color:#808080}
+.page.styling .seg button.on,.page.styling .chips:not(.sty-cats) .chip.on{background:#999;color:#fff;-webkit-text-stroke:.03em currentColor}
+.page.styling .seg button small{color:inherit}
+/* tool buttons (RANDOM OUTFIT, CLEAR, SAVE IMAGE, SAVE AS NEW, EDIT / DELETE): quiet grey chips; SAVE OUTFIT stays the magenta pill */
+.page.styling .btn:not(.btn-ink),.page.styling .ocard-act .link{border:0!important;background:#f2f2f2;color:#808080;font:400 12.5px/1 var(--sf);min-height:34px;padding:2px 14px 0;border-radius:0}
+.page.styling .btn:not(.btn-ink):hover:not(:disabled),.page.styling .ocard-act .link:hover{background:#999;color:#fff}
+.page.styling .ocard-act .link{display:inline-flex;align-items:center;min-height:28px;padding:2px 12px 0}
+.page.styling .btn-ink{background:#aa4081;border-color:#aa4081}
+.page.styling .btn-ink:hover:not(:disabled){border-color:#aa4081}
+/* category filter in the closet list: mini hangers (ALL filled mint when chosen) */
+.page.styling .sty-cats{display:flex;flex-wrap:wrap;gap:10px 6px;align-items:flex-end}
+.page.styling .sty-cats .fx-cat.hg{--u:.44px;flex:none;width:calc(var(--hgw) * .8557 * .44px);height:calc(74.45 * .44px)}
+.page.styling .sty-cats .fx-cat.hg .hg-l{font-size:calc(var(--hgf) * .5px)}
+/* closet list: hairline squares, item centred, colour squares, name shown on hover */
+.page.styling .src-grid{gap:0;padding:0;border:0}
+.page.styling .src-grid .icard{position:relative;border:0;border-right:.5px solid #000;border-bottom:.5px solid #000;border-radius:0;background:#fff;box-shadow:none;transform:none!important}
+.page.styling .src-grid .icard:nth-child(2n+1){border-left:.5px solid #000}
+.page.styling .src-grid .icard:nth-child(-n+2){border-top:.5px solid #000}
+.page.styling .src-grid .icard-img{aspect-ratio:1/1;padding:14%;background:transparent!important;display:grid;place-items:center}
+.page.styling .src-grid .icard-img img{transition:opacity .25s ease}
+.page.styling .src-grid .icard:hover .icard-img img{opacity:.3}
+.page.styling .src-grid .icard-meta{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:10px;text-align:center;opacity:0;transition:opacity .25s ease;pointer-events:none}
+.page.styling .src-grid .icard:hover .icard-meta,.page.styling .src-grid .icard:focus-visible .icard-meta{opacity:1}
+.page.styling .src-grid .icard-cat{display:none}
+.page.styling .src-grid .icard-name{font:400 11px/1.3 var(--sf);color:#000;-webkit-text-stroke:0}
+.page.styling .src-grid .icard:nth-child(28n+1){background:#f4aa85}
+.page.styling .src-grid .icard:nth-child(28n+6),.page.styling .src-grid .icard:nth-child(28n+10){background:#45dcd9}
+.page.styling .src-grid .icard:nth-child(28n+7),.page.styling .src-grid .icard:nth-child(28n+17),.page.styling .src-grid .icard:nth-child(28n+18){background:#c9ffae}
+.page.styling .src-grid .icard:nth-child(28n+15),.page.styling .src-grid .icard:nth-child(28n+25){background:#ffdadd}
+.page.styling .src-grid .icard:nth-child(28n+23){background:#aa4081}
+.page.styling .src-grid .icard:nth-child(28n+24){background:#f4aa85}
+.page.styling .src-grid .icard:nth-child(28n+28){background:#ffdaca}
+.page.styling .src-grid .icard.sel{box-shadow:inset 0 0 0 2px #aa4081}
+/* outfit archive cards: hairline boxes */
+.page.styling .ocard .board{border:.5px solid #000!important}
+.page.styling .ocard-act .link.danger{color:#808080!important}.page.styling .ocard-act .link.danger:hover{color:#fff!important;background:#aa4081}
+/* round 30: STYLING closet list — every square the same, item centred and solid */
+.page.styling .src-grid{grid-auto-rows:max-content}
+.page.styling .src-grid .icard{display:block;aspect-ratio:1/1;height:auto;min-height:0;overflow:hidden;padding:0}
+.page.styling .src-grid .icard-img{position:absolute;inset:0;aspect-ratio:auto;width:100%;height:100%;padding:13%;display:grid;place-items:center}
+.page.styling .src-grid .icard-img>*{width:100%;height:100%;display:grid;place-items:center;margin:0;padding:0;background:none;border:0}
+.page.styling .src-grid .icard-img img{max-width:100%;max-height:100%;width:auto;height:auto;object-fit:contain;filter:url(#fx-solid)}
+.page.styling .src-grid .sel-check{z-index:2}
+.page.styling .src-grid .icard{aspect-ratio:auto}
+.page.styling .src-grid .icard::before{content:"";display:block;padding-top:100%}
+.page.styling .src-grid .icard-img img{mix-blend-mode:normal;border-radius:0}
+.page.styling .src-grid .icard:nth-child(-n+2){border-top:0}
+.page.styling .src-grid{border-top:.5px solid #000}
+/* round 31: STYLING list — every item drawn inside a fixed centred box, so tall pieces never spill out of their square */
+.page.styling .src-grid .icard-img{padding:0}
+.page.styling .src-grid .icard-img img{position:absolute;left:14%;top:14%;width:72%!important;height:72%!important;max-width:none;max-height:none;object-fit:contain;object-position:center}

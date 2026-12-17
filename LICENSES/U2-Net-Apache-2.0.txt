@@ -1,0 +1,3 @@
+U²-Net (u2netp) model weights (assets/ai/u2netp.b64.txt, base64 of the ONNX file)
+Copyright (c) Xuebin Qin. Licensed under the Apache License 2.0.
+https://github.com/xuebinqin/U-2-Net/blob/master/LICENSE
